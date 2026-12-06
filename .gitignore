@@ -1,0 +1,42 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE / editor
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Local runtime data (user-specific)
+data/history.json
+data/last_dns.json
+data/*.json
+
+# Keep folder, ignore contents pattern alternative:
+# !data/.gitkeep
+
+# Logs / temp
+*.log
+*.tmp
+.cache/
+
+# Environment
+.env
+.env.*
